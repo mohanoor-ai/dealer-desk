@@ -1,5 +1,10 @@
 # Working instructions
 
+## Operating kit
+
+Public-safe adoption extract · owner review pending. Start with the [handoff](HANDOFF.md) and [adoption record](docs/adoption.md). Read the [operating guide](docs/project-operating-guide.md) and verify the pinned files with `sha256sum -c docs/operating-standard.sha256`. Keep the stronger existing controls below and take the next actual change through the owner approval stages.
+
+
 Read product-spec.md and docs/architecture.md before changes. The original Windows installation is reference material and must not be edited.
 Keep Python functions small, validate inputs explicitly, and use SQLAlchemy bound parameters. Keep every browser request in frontend/src/api.ts.
 Individual accounts use server-side sessions. Enforce roles on the backend. Never put credentials, customer data or the private learning companion in this repository.
